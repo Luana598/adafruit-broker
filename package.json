@@ -1,0 +1,26 @@
+{
+  "name": "api_sensor",
+  "version":"1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Luana598/API_sensor.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license":"ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Luana598/API_sensor/issues"
+  },
+  "homepage": "https://github.com/Luana598/API_sensor#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1",
+    "node": "^25.9.0"
+  }
+}
